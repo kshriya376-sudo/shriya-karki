@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shriya Karki — Web Developer portfolio">
+  <title>Shriya Karki | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo">SK</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <p class="hero__greeting">Hello, I'm</p>
+        <h1 class="hero__name">Shriya Karki</h1>
+        <p class="hero__role">Web Developer</p>
+        <p class="hero__tagline">I build clean, responsive websites with HTML, CSS, and JavaScript — turning ideas into polished digital experiences.</p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__frame">
+          <img src="assets/profile.png" alt="Shriya Karki" class="hero__photo" width="320" height="400">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About Me</h2>
+        <div class="about reveal">
+          <p>
+            I'm <strong>Shriya Karki</strong>, a web developer passionate about crafting websites that look great
+            and work flawlessly on every device. I focus on writing clean code, thoughtful design, and
+            building experiences people enjoy using.
+          </p>
+          <p>
+            From responsive layouts to interactive features, I love bringing ideas to life on the web —
+            one line of code at a time.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <h2 class="section__title reveal">Skills</h2>
+        <div class="skills">
+          <div class="skill-card reveal">
+            <span class="skill-card__icon">&lt;/&gt;</span>
+            <h3>HTML &amp; CSS</h3>
+            <p>Semantic markup, responsive layouts, Flexbox, Grid, and modern CSS styling</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-card__icon">{ }</span>
+            <h3>JavaScript</h3>
+            <p>Interactive UI, DOM manipulation, form handling, and smooth animations</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-card__icon">&#9745;</span>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first approach ensuring great experiences on all screen sizes</p>
+          </div>
+          <div class="skill-card reveal">
+            <span class="skill-card__icon">&#9733;</span>
+            <h3>Web Development</h3>
+            <p>Full front-end workflow — from wireframe to deployed, polished website</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+        <div class="projects">
+          <article class="project-card reveal">
+            <div class="project-card__header">
+              <h3>Personal Portfolio</h3>
+              <span class="project-card__tag">Web</span>
+            </div>
+            <p>A responsive portfolio built with HTML, CSS, and JavaScript — clean design, smooth animations, and mobile-friendly layout.</p>
+            <a href="#home" class="project-card__link">View project &rarr;</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__header">
+              <h3>Landing Page</h3>
+              <span class="project-card__tag">Web</span>
+            </div>
+            <p>A modern single-page website with hero section, feature cards, and a contact form — built from scratch.</p>
+            <a href="#" class="project-card__link">Coming soon &rarr;</a>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card__header">
+              <h3>Interactive App</h3>
+              <span class="project-card__tag">JS</span>
+            </div>
+            <p>A JavaScript-powered web app with dynamic content, user interactions, and a polished UI.</p>
+            <a href="#" class="project-card__link">Coming soon &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <p class="contact__intro reveal">Have a project in mind or want to connect? I'd love to hear from you.</p>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required placeholder="Your name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Say hello..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+        <div class="contact__social reveal">
+          <a href="mailto:shriya.karki@email.com" class="social-link" aria-label="Email">Email</a>
+          <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+          <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Shriya Karki. Made with care.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
